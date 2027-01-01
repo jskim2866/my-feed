@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>내 피드</title>
+<style>
+:root{--bg:#0e1014;--surface:#171b22;--line:#252b36;--text:#f3f5f8;--sub:#a5b0c0;--muted:#727f93;--accent:#4ade80}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Noto Sans KR",sans-serif;font-size:15px;line-height:1.5}
+.wrap{max-width:720px;margin:auto;padding:16px 16px 40px}h1{font-size:24px;margin:0}.updated{color:var(--muted);font-size:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:14px 0}.chip{flex:0 0 auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--sub);font-weight:600;cursor:pointer}
+.chip.active{background:var(--accent);color:#092012;border-color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;touch-action:pan-y;transition:transform .15s,opacity .15s}.card.is-read{opacity:.6}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(74,222,128,.14);color:var(--accent);font-size:12px;font-weight:700}
+.date{color:var(--muted);font-size:12px;float:right}.title{font-size:17px;font-weight:700;margin:10px 0 6px}.summary{color:var(--sub);font-size:14px;margin:0 0 10px}
+a{color:#7cc4ff;text-decoration:none;font-weight:600}button.act{background:none;border:1px solid var(--line);color:var(--sub);border-radius:8px;padding:6px 12px;margin-left:8px;cursor:pointer}
+.random{border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>내 피드</h1><div class="updated" id="updated">불러오는 중…</div></header>
+<div class="chips" id="chips"></div>
+<button class="act" style="margin:0 0 12px" onclick="toggleTopics()">주제 관리</button>
+<div id="topicPanel" style="display:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px">
+<div style="font-weight:700;margin-bottom:8px">내 주제 키워드</div>
+<div id="topicList"></div>
+<p style="color:var(--muted);font-size:12px">✕를 누르면 이 기기 화면에서 바로 빠져요. 수집 주제까지 바꾸려면 아래 버튼으로 복사해 뮤즈에게 보내주세요.</p>
+<button class="act" style="margin:0" onclick="copyTopics()">주제 목록 복사해서 뮤즈에게 보내기</button>
+</div>
+<div id="randomBox"></div>
+<main id="feed"></main>
+</div>
+<script>
+var CATS={all:'전체',news:'주요뉴스',tax:'세무·사업',elec:'전기·법규',cert:'자격증',car:'자동차',health:'건강',sec:'IT·보안',life:'생활·지역'};
+var state={cat:'all',data:null,randomIdx:0};
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function card(it,random){
+  var read=localStorage.getItem('myfeed:read:'+it.id)==='1';
+  var liked=localStorage.getItem('myfeed:like:'+it.id)==='1';
+  return '<article class="card'+(random?' random':'')+(read?' is-read':'')+'" data-id="'+it.id+'">'
+    +'<span class="badge">'+(random?'🎲 오늘의 랜덤 한 꼭지':esc(CATS[it.category]||it.category))+'</span>'
+    +'<span class="date">'+esc((it.published||'').slice(0,16))+'</span>'
+    +'<div class="title">'+esc(it.title)+'</div>'
+    +(it.summary?'<p class="summary">'+esc(it.summary)+'</p>':'')
+    +'<div style="color:var(--muted);font-size:12px;margin-bottom:10px">'+esc(it.source)+'</div>'
+    +'<a href="'+esc(it.link)+'" target="_blank" rel="noopener">원문 보기</a>'
+    +'<button class="act" onclick="toggle(\'read\',\''+it.id+'\')">'+(read?'읽음 취소':'읽음')+'</button>'
+    +'<button class="act" onclick="toggle(\'like\',\''+it.id+'\')">'+(liked?'♥ 저장됨':'♡ 저장')+'</button>'
+    +'<button class="act" onclick="shareItem(\''+it.id+'\')">공유·물어보기</button>'
+    +(random?'<button class="act" onclick="nextRandom()">다른 거 뽑기</button>':'')
+    +'</article>';
+}
+function toggle(kind,id){var k='myfeed:'+kind+':'+id;localStorage.getItem(k)==='1'?localStorage.removeItem(k):localStorage.setItem(k,'1');render();}
+function findItem(id){var all=state.data.items.concat(state.data.random);for(var i=0;i<all.length;i++)if(all[i].id===id)return all[i];}
+function shareItem(id){var it=findItem(id);if(!it)return;
+  var text='이 소식 어때?\n'+it.title+'\n'+it.link;
+  if(navigator.share){navigator.share({title:it.title,text:text,url:it.link}).catch(function(){});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){alert('복사했어요. 뮤즈나 피클 채팅에 붙여넣어 물어보세요.');});}
+  else{prompt('복사해서 물어보세요',text);}}
+function nextRandom(){state.randomIdx=(state.randomIdx+1)%state.data.random.length;render();}
+var BASE_TOPICS=["전기산업기사", "KEC 전기설비규정", "소상공인 지원", "개인사업자 세금", "BMW 320d", "평택 아산"];
+function myTopics(){try{var v=JSON.parse(localStorage.getItem('myfeed:topics'));if(Array.isArray(v))return v;}catch(e){}return BASE_TOPICS.slice();}
+function saveTopics(v){localStorage.setItem('myfeed:topics',JSON.stringify(v));}
+function toggleTopics(){var p=document.getElementById('topicPanel');p.style.display=p.style.display==='none'?'block':'none';renderTopics();}
+function renderTopics(){document.getElementById('topicList').innerHTML=myTopics().map(function(k,i){
+ return '<span class="badge" style="margin:0 6px 6px 0">'+esc(k)+' <a href="#" onclick="removeTopic('+i+');return false" style="color:inherit">✕</a></span>'}).join('')||'<span style="color:var(--muted)">주제가 없어요</span>';}
+function removeTopic(i){var t=myTopics();t.splice(i,1);saveTopics(t);renderTopics();render();}
+function copyTopics(){var text='피드 주제를 이렇게 바꿔줘: '+myTopics().join(', ');
+ if(navigator.share)navigator.share({text:text}).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){alert('복사했어요. 뮤즈 채팅에 붙여넣어 주세요.');});}
+function render(){
+  var d=state.data;if(!d)return;
+  document.getElementById('updated').textContent='마지막 갱신 '+d.updated_at.replace('T',' ').slice(0,16);
+  document.getElementById('chips').innerHTML=Object.keys(CATS).map(function(c){
+    return '<button class="chip'+(state.cat===c?' active':'')+'" onclick="state.cat=\''+c+'\';render()">'+CATS[c]+'</button>'}).join('');
+  document.getElementById('randomBox').innerHTML=d.random.length?card(d.random[state.randomIdx%d.random.length],true):'';
+  var removed=BASE_TOPICS.filter(function(k){return myTopics().indexOf(k)<0});
+  var items=state.cat==='news'?(d.news||[]):d.items.filter(function(it){
+    if(state.cat!=='all'&&it.category!==state.cat)return false;
+    var blob=it.title+' '+(it.summary||'')+' '+it.source;
+    return !removed.some(function(k){return blob.indexOf(k.split(' ')[0])>=0 && myTopics().every(function(m){return blob.indexOf(m.split(' ')[0])<0})});
+  });
+  items.sort(function(a,b){var ra=localStorage.getItem('myfeed:read:'+a.id)==='1'?1:0,rb=localStorage.getItem('myfeed:read:'+b.id)==='1'?1:0;return ra-rb;});
+  document.getElementById('feed').innerHTML=items.length?items.map(function(it){return card(it,false)}).join(''):'<p style="color:var(--muted)">이 분류에 카드가 없어요.</p>';
+}
+document.addEventListener('pointerdown',function(e){
+  var card=e.target.closest('.card');if(!card||e.target.closest('a,button'))return;
+  var startX=e.clientX,moved=0;
+  function move(ev){moved=ev.clientX-startX;card.style.transform='translateX('+moved+'px)';card.style.opacity=Math.max(.4,1-Math.abs(moved)/300);}
+  function up(){document.removeEventListener('pointermove',move);document.removeEventListener('pointerup',up);
+    card.style.transform='';card.style.opacity='';
+    if(Math.abs(moved)>80){var id=card.getAttribute('data-id');var k='myfeed:read:'+id;
+      localStorage.getItem(k)==='1'?localStorage.removeItem(k):localStorage.setItem(k,'1');render();}}
+  document.addEventListener('pointermove',move);document.addEventListener('pointerup',up);
+});
+fetch('data/latest.json').then(function(r){return r.json()}).then(function(d){state.data=d;render();})
+.catch(function(){document.getElementById('updated').textContent='data/latest.json을 불러오지 못했어요. 수집기를 먼저 돌려주세요.';});
+</script>
+</body>
+</html>

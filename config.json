@@ -1,0 +1,97 @@
+{
+ "added": [],
+ "exclude": [
+  "광고",
+  "홍보",
+  "이벤트 참여",
+  "무료상담"
+ ],
+ "feeds": [
+  {
+   "category": "sec",
+   "grade": 3,
+   "name": "GeekNews",
+   "url": "https://news.hada.io/rss/news"
+  },
+  {
+   "category": "sec",
+   "grade": 3,
+   "name": "GitHub Blog",
+   "url": "https://github.blog/feed/"
+  },
+  {
+   "category": "sec",
+   "grade": 3,
+   "name": "GitHub Changelog",
+   "url": "https://github.blog/changelog/feed/"
+  }
+ ],
+ "max_items": 30,
+ "random_feeds": [
+  {
+   "category": "life",
+   "grade": 2,
+   "name": "NASA",
+   "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+  },
+  {
+   "name": "GeekNews",
+   "url": "https://news.hada.io/rss/news",
+   "category": "life",
+   "grade": 2
+  }
+ ],
+ "sensitive_exclude": [],
+ "topics": [
+  {
+   "category": "cert",
+   "keyword": "전기산업기사",
+   "weight": 5
+  },
+  {
+   "category": "elec",
+   "keyword": "KEC 전기설비규정",
+   "weight": 5
+  },
+  {
+   "category": "tax",
+   "keyword": "소상공인 지원",
+   "weight": 4
+  },
+  {
+   "category": "tax",
+   "keyword": "개인사업자 세금",
+   "weight": 3
+  },
+  {
+   "category": "car",
+   "keyword": "BMW 320d",
+   "weight": 3
+  },
+  {
+   "category": "life",
+   "keyword": "평택 아산",
+   "weight": 2
+  }
+ ],
+ "news_feeds": [
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr/rss/news.xml",
+   "category": "news",
+   "grade": 4
+  },
+  {
+   "name": "JTBC",
+   "url": "https://fs.jtbc.co.kr/RSS/newsflash.xml",
+   "category": "news",
+   "grade": 3
+  },
+  {
+   "name": "SBS",
+   "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01",
+   "category": "news",
+   "grade": 3
+  }
+ ]
+}
