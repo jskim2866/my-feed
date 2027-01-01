@@ -88,6 +88,7 @@ def main():
         it["id"] = hashlib.sha1(("random:" + it["title"] + it["link"]).encode()).hexdigest()[:12]
     random_pool.sort(key=lambda x: hashlib.sha1((today + x["title"]).encode()).hexdigest())
     out = {"updated_at": datetime.now(KST).isoformat(timespec="seconds"),
+           "topics": [t["keyword"] for t in cfg["topics"] + cfg.get("added", [])],
            "items": top, "news": news_items[:20], "random": random_pool[:4], "errors": errors}
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data/latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -63,13 +63,17 @@ function shareItem(id){var it=findItem(id);if(!it)return;
   else{prompt('복사해서 물어보세요',text);}}
 function nextRandom(){state.randomIdx=(state.randomIdx+1)%state.data.random.length;render();}
 var BASE_TOPICS=["전기산업기사", "KEC 전기설비규정", "소상공인 지원", "개인사업자 세금", "BMW 320d", "평택 아산"];
-function myTopics(){try{var v=JSON.parse(localStorage.getItem('myfeed:topics'));if(Array.isArray(v))return v;}catch(e){}return BASE_TOPICS.slice();}
-function saveTopics(v){localStorage.setItem('myfeed:topics',JSON.stringify(v));}
+function baseTopics(){return (state.data&&Array.isArray(state.data.topics)&&state.data.topics.length)?state.data.topics:BASE_TOPICS;}
+function removedTopics(){try{var v=JSON.parse(localStorage.getItem('myfeed:removed'));if(Array.isArray(v))return v;
+  var old=JSON.parse(localStorage.getItem('myfeed:topics'));
+  if(Array.isArray(old))return BASE_TOPICS.filter(function(k){return old.indexOf(k)<0});}catch(e){}return [];}
+function myTopics(){var r=removedTopics();return baseTopics().filter(function(k){return r.indexOf(k)<0});}
+function saveRemoved(v){localStorage.setItem('myfeed:removed',JSON.stringify(v));localStorage.removeItem('myfeed:topics');}
 function toggleTopics(){var p=document.getElementById('topicPanel');p.style.display=p.style.display==='none'?'block':'none';renderTopics();}
 function renderTopics(){document.getElementById('topicList').innerHTML=myTopics().map(function(k,i){
  return '<span class="badge" style="margin:0 6px 6px 0">'+esc(k)+' <a href="#" onclick="removeTopic('+i+');return false" style="color:inherit">✕</a></span>'}).join('')||'<span style="color:var(--muted)">주제가 없어요</span>';}
-function removeTopic(i){var t=myTopics();t.splice(i,1);saveTopics(t);renderTopics();render();}
-function copyTopics(){var text='피드 주제를 이렇게 바꿔줘: '+myTopics().join(', ');
+function removeTopic(i){var k=myTopics()[i];var r=removedTopics();if(k&&r.indexOf(k)<0)r.push(k);saveRemoved(r);renderTopics();render();}
+function copyTopics(){var text='피드에서 이 주제를 빼줘: '+removedTopics().join(', ')+'\n남은 주제: '+myTopics().join(', ');
  if(navigator.share)navigator.share({text:text}).catch(function(){});
  else if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){alert('복사했어요. 뮤즈 채팅에 붙여넣어 주세요.');});}
 function render(){
@@ -78,7 +82,7 @@ function render(){
   document.getElementById('chips').innerHTML=Object.keys(CATS).map(function(c){
     return '<button class="chip'+(state.cat===c?' active':'')+'" onclick="state.cat=\''+c+'\';render()">'+CATS[c]+'</button>'}).join('');
   document.getElementById('randomBox').innerHTML=d.random.length?card(d.random[state.randomIdx%d.random.length],true):'';
-  var removed=BASE_TOPICS.filter(function(k){return myTopics().indexOf(k)<0});
+  var removed=removedTopics();
   var items=state.cat==='news'?(d.news||[]):d.items.filter(function(it){
     if(state.cat!=='all'&&it.category!==state.cat)return false;
     var blob=it.title+' '+(it.summary||'')+' '+it.source;
