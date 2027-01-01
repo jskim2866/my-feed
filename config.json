@@ -1,24 +1,5 @@
 {
- "added": [
-  {
-   "category": "sec",
-   "keyword": "무료 AI 도구",
-   "weight": 2,
-   "added_at": "2027-01-01"
-  },
-  {
-   "category": "sec",
-   "keyword": "OpenRouter",
-   "weight": 2,
-   "added_at": "2027-01-01"
-  },
-  {
-   "category": "health",
-   "keyword": "혈당 관리 식단",
-   "weight": 2,
-   "added_at": "2027-01-01"
-  }
- ],
+ "added": [],
  "exclude": [
   "광고",
   "홍보",
@@ -62,11 +43,6 @@
  ],
  "sensitive_exclude": [],
  "topics": [
-  {
-   "category": "cert",
-   "keyword": "전기산업기사",
-   "weight": 5
-  },
   {
    "category": "elec",
    "keyword": "KEC 전기설비규정",
