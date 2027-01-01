@@ -60,14 +60,14 @@ def main():
         it["id"] = key[:12]
         scored.append(it)
     scored.sort(key=lambda x: -x["score"])
-    by_cat = {}
+    by_src = {}
     for it in scored:
-        by_cat.setdefault(it["category"], []).append(it)
+        by_src.setdefault(it["source"], []).append(it)
     top, limit = [], cfg["max_items"]
-    while len(top) < limit and any(by_cat.values()):
-        for cat in list(by_cat):
-            if by_cat[cat] and len(top) < limit:
-                top.append(by_cat[cat].pop(0))
+    while len(top) < limit and any(by_src.values()):
+        for src in list(by_src):
+            if by_src[src] and len(top) < limit:
+                top.append(by_src[src].pop(0))
     def pub_ts(it):
         try:
             return parsedate_to_datetime(it["published"]).timestamp()
