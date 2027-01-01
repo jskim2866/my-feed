@@ -3,19 +3,16 @@
   {
    "category": "tax",
    "keyword": "해외직구 경비처리",
-   "weight": 2,
    "added_at": "2027-01-02"
   },
   {
    "category": "tax",
    "keyword": "사업자 차량 부가세",
-   "weight": 2,
    "added_at": "2027-01-02"
   },
   {
    "category": "life",
    "keyword": "가열식 가습기",
-   "weight": 2,
    "added_at": "2027-01-02"
   }
  ],
@@ -67,10 +64,6 @@
   {
    "category": "tax",
    "keyword": "개인사업자 세금"
-  },
-  {
-   "category": "car",
-   "keyword": "BMW 320d"
   },
   {
    "category": "life",
