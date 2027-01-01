@@ -2,6 +2,7 @@
 import hashlib, html, json, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -67,7 +68,12 @@ def main():
         for cat in list(by_cat):
             if by_cat[cat] and len(top) < limit:
                 top.append(by_cat[cat].pop(0))
-    top.sort(key=lambda x: -x["score"])
+    def pub_ts(it):
+        try:
+            return parsedate_to_datetime(it["published"]).timestamp()
+        except Exception:
+            return 0
+    top.sort(key=pub_ts, reverse=True)
     if not top:
         print("0건 발행 방지: 선정 결과 없음, 기존 파일 유지", file=sys.stderr)
         return 1
