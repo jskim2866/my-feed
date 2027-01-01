@@ -62,7 +62,15 @@ def main():
         it["id"] = key[:12]
         scored.append(it)
     scored.sort(key=lambda x: -x["score"])
-    top = scored[: cfg["max_items"]]
+    by_cat = {}
+    for it in scored:
+        by_cat.setdefault(it["category"], []).append(it)
+    top, limit = [], cfg["max_items"]
+    while len(top) < limit and any(by_cat.values()):
+        for cat in list(by_cat):
+            if by_cat[cat] and len(top) < limit:
+                top.append(by_cat[cat].pop(0))
+    top.sort(key=lambda x: -x["score"])
     if not top:
         print("0건 발행 방지: 선정 결과 없음, 기존 파일 유지", file=sys.stderr)
         return 1
