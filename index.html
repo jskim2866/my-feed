@@ -41,7 +41,7 @@ var state={cat:'all',data:null,randomIdx:0};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function card(it,random){
   var read=!!localStorage.getItem('myfeed:read:'+it.id);
-  var liked=localStorage.getItem('myfeed:like:'+it.id)==='1';
+  var liked=!!localStorage.getItem('myfeed:like:'+it.id);
   return '<article class="card'+(random?' random':'')+(read?' is-read':'')+'" data-id="'+it.id+'">'
     +'<span class="badge">'+(random?'🎲 오늘의 랜덤 한 꼭지':esc(CATS[it.category]||it.category))+'</span>'
     +'<span class="date">'+esc((it.published||'').slice(0,16))+'</span>'
@@ -50,7 +50,7 @@ function card(it,random){
     +'<div style="color:var(--muted);font-size:12px;margin-bottom:10px">'+esc(it.source)+'</div>'
     +'<a href="'+esc(it.link)+'" target="_blank" rel="noopener">원문 보기</a>'
     +'<button class="act" onclick="toggle(\'read\',\''+it.id+'\')">'+(read?'읽음 취소':'읽음')+'</button>'
-    +'<button class="act" onclick="toggle(\'like\',\''+it.id+'\')">'+(liked?'♥ 저장됨':'♡ 저장')+'</button>'
+    +'<button class="act" '+(liked?'style="color:#f43f5e;border-color:#f43f5e" ':'')+'onclick="toggle(\'like\',\''+it.id+'\')">'+(liked?'♥ 저장됨':'♡ 저장')+'</button>'
     +'<button class="act" onclick="shareItem(\''+it.id+'\')">공유·물어보기</button>'
     +(random?'<button class="act" onclick="nextRandom()">다른 거 뽑기</button>':'')
     +'</article>';
