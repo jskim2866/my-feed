@@ -45,28 +45,23 @@
  "topics": [
   {
    "category": "elec",
-   "keyword": "KEC 전기설비규정",
-   "weight": 5
+   "keyword": "KEC 전기설비규정"
   },
   {
    "category": "tax",
-   "keyword": "소상공인 지원",
-   "weight": 4
+   "keyword": "소상공인 지원"
   },
   {
    "category": "tax",
-   "keyword": "개인사업자 세금",
-   "weight": 3
+   "keyword": "개인사업자 세금"
   },
   {
    "category": "car",
-   "keyword": "BMW 320d",
-   "weight": 3
+   "keyword": "BMW 320d"
   },
   {
    "category": "life",
-   "keyword": "평택 아산",
-   "weight": 2
+   "keyword": "평택 아산"
   }
  ],
  "news_feeds": [

@@ -55,9 +55,6 @@ def main():
             continue
         seen.add(key)
         score = it["grade"]
-        for t in cfg["topics"] + cfg.get("added", []):
-            if t["keyword"].split()[0] in blob:
-                score += t.get("weight", 2)
         it["score"] = score
         it["id"] = key[:12]
         scored.append(it)
