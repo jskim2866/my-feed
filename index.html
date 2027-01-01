@@ -39,7 +39,7 @@ var CATS={all:'전체',news:'주요뉴스',tax:'세무·사업',elec:'전기·�
 var state={cat:'all',data:null,randomIdx:0};
 function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function card(it,random){
-  var read=localStorage.getItem('myfeed:read:'+it.id)==='1';
+  var read=!!localStorage.getItem('myfeed:read:'+it.id);
   var liked=localStorage.getItem('myfeed:like:'+it.id)==='1';
   return '<article class="card'+(random?' random':'')+(read?' is-read':'')+'" data-id="'+it.id+'">'
     +'<span class="badge">'+(random?'🎲 오늘의 랜덤 한 꼭지':esc(CATS[it.category]||it.category))+'</span>'
@@ -54,7 +54,7 @@ function card(it,random){
     +(random?'<button class="act" onclick="nextRandom()">다른 거 뽑기</button>':'')
     +'</article>';
 }
-function toggle(kind,id){var k='myfeed:'+kind+':'+id;localStorage.getItem(k)==='1'?localStorage.removeItem(k):localStorage.setItem(k,'1');render();}
+function toggle(kind,id){var k='myfeed:'+kind+':'+id;localStorage.getItem(k)?localStorage.removeItem(k):localStorage.setItem(k,String(Date.now()));render();}
 function findItem(id){var all=state.data.items.concat(state.data.random);for(var i=0;i<all.length;i++)if(all[i].id===id)return all[i];}
 function shareItem(id){var it=findItem(id);if(!it)return;
   var text='이 소식 어때?\n'+it.title+'\n'+it.link;
@@ -88,7 +88,10 @@ function render(){
     var blob=it.title+' '+(it.summary||'')+' '+it.source;
     return !removed.some(function(k){return blob.indexOf(k.split(' ')[0])>=0 && myTopics().every(function(m){return blob.indexOf(m.split(' ')[0])<0})});
   });
-  items.sort(function(a,b){var ra=localStorage.getItem('myfeed:read:'+a.id)==='1'?1:0,rb=localStorage.getItem('myfeed:read:'+b.id)==='1'?1:0;if(ra!==rb)return ra-rb;return (Date.parse(b.published)||0)-(Date.parse(a.published)||0);});
+  items=items.filter(function(it){var rv=localStorage.getItem('myfeed:read:'+it.id);
+    if(!rv||localStorage.getItem('myfeed:like:'+it.id))return true;
+    var ts=parseInt(rv,10);return isNaN(ts)||(Date.now()-ts)<2*24*3600*1000;});
+  items.sort(function(a,b){var ra=localStorage.getItem('myfeed:read:'+a.id)?1:0,rb=localStorage.getItem('myfeed:read:'+b.id)?1:0;if(ra!==rb)return ra-rb;return (Date.parse(b.published)||0)-(Date.parse(a.published)||0);});
   document.getElementById('feed').innerHTML=items.length?items.map(function(it){return card(it,false)}).join(''):'<p style="color:var(--muted)">이 분류에 카드가 없어요.</p>';
 }
 document.addEventListener('pointerdown',function(e){
@@ -98,7 +101,7 @@ document.addEventListener('pointerdown',function(e){
   function up(){document.removeEventListener('pointermove',move);document.removeEventListener('pointerup',up);
     card.style.transform='';card.style.opacity='';
     if(Math.abs(moved)>80){var id=card.getAttribute('data-id');var k='myfeed:read:'+id;
-      localStorage.getItem(k)==='1'?localStorage.removeItem(k):localStorage.setItem(k,'1');render();}}
+      localStorage.getItem(k)?localStorage.removeItem(k):localStorage.setItem(k,String(Date.now()));render();}}
   document.addEventListener('pointermove',move);document.addEventListener('pointerup',up);
 });
 fetch('data/latest.json').then(function(r){return r.json()}).then(function(d){state.data=d;render();})
