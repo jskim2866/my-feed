@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:13:53+09:00",
+ "updated_at": "2027-01-01T20:30:25+09:00",
  "topics": [
   "KEC 전기설비규정",
   "소상공인 지원",
@@ -8,6 +8,17 @@
   "평택 아산"
  ],
  "items": [
+  {
+   "title": "김환연 부평구의회 의장 신년사 \"민생경제·소상공인 지원 살필 것\" - 국제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUjZoeGUxNVJ1c2dWRkhzTHR6VkhLNFV1YzB0WEZES0xUUVUwUnBfVzF0M1lTeWNxQ0NwR0dhbF9OeXFtN0JhMm1PNlRPMGNPSTRoZGw0cU1PNkJGSEFhT09PYV94Z2dCNkEzcTNB?oc=5",
+   "source": "Google뉴스:소상공인 지원",
+   "category": "tax",
+   "grade": 2,
+   "published": "Thu, 31 Dec 2026 10:25:22 GMT",
+   "summary": "김환연 부평구의회 의장 신년사 \"민생경제·소상공인 지원 살필 것\"  국제뉴스",
+   "score": 2,
+   "id": "6e5173701a5a"
+  },
   {
    "title": "AI ‘버드’ 연동 vs ‘단골’ 범위 확장… 네카오, 소상공인 지원 강화 - 천지일보",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRUFuQlNSR1pQYnRhcEF3Q2VSbzRzZ19hVGxDY3hyNTJkbWZ4OU9keHBHSmd1VTdGQnJwOGpkRU1IYWZyWEJRZV9ESTFjbjdjZjcwMWRJeWEwa00xcnNfT0RnbHdSTFA3Z2c?oc=5",
@@ -53,17 +64,6 @@
    "id": "1227a98e324d"
   },
   {
-   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Wed, 30 Dec 2026 16:00:00 +0000",
-   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
-   "score": 3,
-   "id": "b77567e721b7"
-  },
-  {
    "title": "둔포면 주민 1516명 평택비행장 소음 피해 보상길 열려 - 대전일보",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmNmM5T0dmc2RSaVlyNzhQZTdTZzBTVVJ4NHBQRXFpUWw2NmNkVU9EUzhmeGJnLWMxVXd4QmZfQVZBSXNlS2FhYk1JWWItbGl2d21wczlIVXowd25tVC0zVEx4M1ZIMTJ0VW5kcjdZTdIBc0FVX3lxTFAzV1lVZ0VaRW84cVF3bUtMcFdEM0xPUGV2ZXRvZ3BFZ0VOa0dFekVWZlhLWjkzU2J4S1lLRXVIT1Zpd3Z3WHJyNWJjY3JCN2pBV3o4aDhXeDZZcWR4TXZzenhuSDNIblR6Q1Q2SEx4UnUtams?oc=5",
    "source": "Google뉴스:평택 아산",
@@ -84,17 +84,6 @@
    "summary": "당진~청주 고속도로 인주~염치 7.1km 31일 개통…익산~평택선·경부선 고속도로로 잇는다  어반톡",
    "score": 2,
    "id": "cd6b1a6590fd"
-  },
-  {
-   "title": "포항시, 2027년 소상공인 지원 확대…특례보증 1400억 원 추진 - 국제뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00NDFLdUZ5elB0cVZIRTd5RjZmS2ktQ1YxNUU5ZmZKbkg4VDhGQ2FpTFpYWGdyeHZjQzUwTFdpMWZPYWJDUVc4YUNEY3drMmZjX0pJM3N3am1kUTRhQ29kWG5yNkhIWFJvRExHYTR3?oc=5",
-   "source": "Google뉴스:소상공인 지원",
-   "category": "tax",
-   "grade": 2,
-   "published": "Wed, 30 Dec 2026 02:17:22 GMT",
-   "summary": "포항시, 2027년 소상공인 지원 확대…특례보증 1400억 원 추진  국제뉴스",
-   "score": 2,
-   "id": "259f9bb3c837"
   },
   {
    "title": "아산 둔포면 평택비행장 소음대책지역 3.2배 확대…주민 1516명 보상 대상 - 신아일보",
@@ -130,17 +119,6 @@
    "id": "5307899235ce"
   },
   {
-   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-   "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Tue, 29 Dec 2026 16:00:00 +0000",
-   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
-   "score": 3,
-   "id": "b36e651a151e"
-  },
-  {
    "title": "인주-염치 고속도로 31일 개통... 아산-천안과 익산-평택 고속도로 연결 - M포스트",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HQkRuMjU4cGt5ZzFCWGNiM2dRbVFJU2RIa0ZXcWxoSXNKYmwtY0NERkN2TmZTeEl5OHY0dmZSS1RVNUFuamF6VlNneWM5dkREVXBkVXg3Qkh2RExuMnlhcThYZUNGd2RxVVZGVXhFSDk?oc=5",
    "source": "Google뉴스:평택 아산",
@@ -172,17 +150,6 @@
    "summary": "BMW 320d 실내 거주성과 주행 만족도  브런치",
    "score": 2,
    "id": "14ca28cfb7da"
-  },
-  {
-   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-   "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Mon, 28 Dec 2026 16:00:00 +0000",
-   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on T",
-   "score": 3,
-   "id": "c387c982a132"
   },
   {
    "title": "BMW 3시리즈 풀체인지 앞두고 6,080만원, 지금 구매해도 괜찮을까? - Daum",
@@ -238,39 +205,6 @@
    "summary": "3시리즈(E90/E93) 이미지  다나와 자동차",
    "score": 2,
    "id": "55ec4db54e9f"
-  },
-  {
-   "title": "What if your data analytics agent can learn in between requests?",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Tue, 22 Dec 2026 16:00:00 +0000",
-   "summary": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
-   "score": 3,
-   "id": "538febdc93c7"
-  },
-  {
-   "title": "Highlights from Git 2.98",
-   "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Mon, 21 Dec 2026 17:30:16 +0000",
-   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on The GitHub Blog.",
-   "score": 3,
-   "id": "8e6dd55bca1c"
-  },
-  {
-   "title": "These are the Copilot skills GitHub employees use every day",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-   "source": "GitHub Blog",
-   "category": "sec",
-   "grade": 3,
-   "published": "Mon, 21 Dec 2026 16:00:00 +0000",
-   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
-   "score": 3,
-   "id": "d638b8535ac9"
   },
   {
    "title": "직류배전·재생에너지·전기차 충전, 전기설비 안전기준 정비 - 산경e뉴스",
@@ -337,9 +271,86 @@
    "summary": "대한전기산업연합회, ‘2026년도 전기설비기술기준 기술세미나’ 개최  전기저널",
    "score": 2,
    "id": "884186db3a11"
+  },
+  {
+   "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 20:00:30",
+   "summary": "연세대학교 내부 데이터를 탈취했다고 주장한 랜섬웨어 조직 옵소프트(OBSOFT)의 다크웹 게시물이 지난 12월 30일 공개 예고 상태에서 공개(Published) 상태로 변경된 것으로 파악됐다. 다만 공격 조직이 탈취했다고 주장한 420.86GB 규모의 데이터 전체가 실제 공개됐는지는 확인되지 않았다.■ 다크웹 게시물 상태 변경…파일 수 7,000개 이상 표시해외 사이버 위협 인텔리전스 플랫폼 쓰렛클러스터(ThreatCluster)의 수집 기록에 따르면, 옵소프트의 연세대 관련 게시물에 표시된 파일 수와 공개 상태가 지난 12월 3",
+   "score": 3,
+   "id": "58fd1fe26567"
+  },
+  {
+   "title": "미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210654",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 13:15:42",
+   "summary": "미국 국립표준기술연구소(NIST)가 2026년 12월 30일 양자내성암호(PQC) 전환 일정을 개정했다. 가장 먼저 교체를 권고한 대상은 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호다.NIST는 이들 방식을 발표 즉시 ‘사용 비권장’으로 분류했고, 2028년 1월 1일부터는 새로운 정보를 보호하는 용도로 사용을 허용하지 않기로 했다. RSA와 P-384 이상 타원곡선 암호는 2029년 1월 1일부터 사용 비권장 단계에 들어간다.이번 개정은 미 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 국가안보국(N",
+   "score": 3,
+   "id": "3ca704931142"
+  },
+  {
+   "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210653",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 13:07:11",
+   "summary": "누적회원 124만 명, 누적 거래금액 2조 원 규모의 디지털 상품거래 플랫폼 ‘비단(Bdan)’에서 외부 해킹으로 고객 개인정보와 거래·자산정보 등이 유출됐을 가능성이 제기됐다. 특히 이용자의 로그인 상태를 유지하는 인증 토큰도 유출 가능 항목에 포함돼 추가적인 계정 도용과 부정거래 발생 여부가 주목된다.1일 데일리시큐가 비단 공식 홈페이지를 확인한 결과, 운영사인 비단골드(대표 김상민)는 지난해 12월 31일 개인정보 유출 관련 안내문을 게시하고 외부의 불법적인 시스템 접근으로 일부 고객의 개인정보가 유출됐을 가능성이 있다고 밝혔",
+   "score": 3,
+   "id": "233ccc657093"
+  },
+  {
+   "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 13:02:20",
+   "summary": "IT 서비스 전문기업 웅진에서 발생한 개인정보 유출 사고와 관련해 전·현직 임직원의 업무시스템 계정 비밀번호도 유출된 사실이 추가로 확인됐다.1일 데일리시큐가 웅진IT 공식 홈페이지를 확인한 결과, 회사는 지난해 12월 23일 게시한 개인정보 유출 안내문을 31일 수정하고 WPMS 계정의 암호화된 비밀번호가 추가로 유출됐다고 밝혔다.■ 전·현직 임직원 개인정보 유출…전체 사용자 비밀번호 초기화웅진에 따르면 개인정보 유출 사고는 2026년 12월 10일 발생한 것으로 추정된다. 외부 공격자의 불법적인 접근으로 회사가 관리하던 일부 전",
+   "score": 3,
+   "id": "fba048fba6c4"
+  },
+  {
+   "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210651",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 12:56:00",
+   "summary": "연세대학교에서 개인정보 유출 사고가 잇따르고 있는 가운데 미래캠퍼스에서도 외부 해킹 공격으로 구성원들의 주민등록번호와 학적정보 등이 유출된 사실이 확인됐다.1일 데일리시큐가 연세대학교 미래캠퍼스 공식 홈페이지를 확인한 결과, 대학 측은 지난해 12월 31일 ‘개인정보 유출 사실 안내 및 사과문(미래캠퍼스)’을 게시하고 외부 비인가자의 교내 홈페이지 불법 접근으로 일부 구성원의 개인정보가 유출됐다고 밝혔다.특히 이번 사고 발생 시점은 12월 29일로, 앞서 12월 24일 발생한 연세대학교 대표 홈페이지 및 연세포털 침해사고와는 시점이",
+   "score": 3,
+   "id": "5b4ee825cb91"
+  },
+  {
+   "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210650",
+   "source": "데일리시큐",
+   "category": "sec",
+   "grade": 3,
+   "published": "2027-01-01 12:07:15",
+   "summary": "2027년 국내 사이버보안과 개인정보보호 정책에 큰 변화가 시작된다. 2026년 금융·통신·공공·산업 분야에서 대규모 침해사고와 개인정보 유출이 잇따르면서 정부가 기업의 정보보호 책임과 관리·감독을 강화하고 국가 사이버방어체계 개편에 나섰다.정보보호 공시 의무 대상이 확대되고 주요 개인정보처리기관에 대한 정보보호 및 개인정보보호 관리체계(ISMS-P) 인증 의무화가 시행된다. 이미 도입된 개인정보 유출에 대한 징벌적 과징금과 대표이사의 개인정보 보호 책임도 기업 경영에 직접적인 영향을 미치게 된다.정부는 인공지능을 활용한 사이버방어",
+   "score": 3,
+   "id": "a9f2d431e750"
   }
  ],
  "news": [
+  {
+   "title": "조선산업·해수부 밑그림 그린 신동식 회장 별세",
+   "link": "https://www.yna.co.kr/view/AKR20270101009100505",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Fri, 1 Jan 2027 20:12:27 +0900",
+   "summary": "(서울=연합뉴스) 이충원 기자 = 해외에서 조선 기술자로 일하다 귀국해 박정희 정부의 조선산업 육성계획을 수립하고, 해양수산부 창설의 토대가 된...",
+   "id": "48a36fee097f",
+   "score": 4
+  },
   {
    "title": "[날씨] 새해 첫 토요일 아침 최저 -13도…전국 곳곳에 눈·비",
    "link": "https://www.yna.co.kr/view/AKR20270101058900004",
@@ -547,17 +558,6 @@
    "published": "Fri, 1 Jan 2027 18:33:13 +0900",
    "summary": "(서울=연합뉴스) 이대호 이은정 기자 = 남자 프로배구 대한항공이 새해 첫날 라이벌 삼성화재를 꺾고 하루 만에 2위 자리를 되찾았다.",
    "id": "e64434746b8b",
-   "score": 4
-  },
-  {
-   "title": "文, 金에 화합 주문하며 \"대학생 선동·오도됐다 규정하면 안돼\"(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20270101055851001",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Fri, 1 Jan 2027 18:27:11 +0900",
-   "summary": "(양산·서울=연합뉴스) 김정진 강태우 기자 = 더불어민주당 김민석 대표가 이른바 4통(김대중·노무현·문재인·이재명) 통합 행보로 새해를 시작했다...",
-   "id": "d7b2ca4e9ccb",
    "score": 4
   }
  ],
