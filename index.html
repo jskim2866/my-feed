@@ -94,7 +94,7 @@ function render(){
   });
   items=items.filter(function(it){var rv=localStorage.getItem('myfeed:read:'+it.id);
     if(!rv||localStorage.getItem('myfeed:like:'+it.id))return true;
-    var ts=parseInt(rv,10);if(isNaN(ts)||ts<1000000000000){localStorage.setItem('myfeed:read:'+it.id,String(Date.now()));return true;}return (Date.now()-ts)<2*24*3600*1000;});
+    var ts=parseInt(rv,10);if(isNaN(ts)||ts<1000000000000){localStorage.setItem('myfeed:read:'+it.id,String(Date.now()));return true;}if((Date.now()-ts)>=2*24*3600*1000){localStorage.removeItem('myfeed:read:'+it.id);return false;}return true;});
   items.sort(function(a,b){var ra=localStorage.getItem('myfeed:read:'+a.id)?1:0,rb=localStorage.getItem('myfeed:read:'+b.id)?1:0;if(ra!==rb)return ra-rb;return (Date.parse(b.published)||0)-(Date.parse(a.published)||0);});
   document.getElementById('feed').innerHTML=items.length?items.map(function(it){return card(it,false)}).join(''):'<p style="color:var(--muted)">이 분류에 카드가 없어요.</p>';
 }
