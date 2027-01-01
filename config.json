@@ -1,5 +1,24 @@
 {
- "added": [],
+ "added": [
+  {
+   "category": "sec",
+   "keyword": "무료 AI 도구",
+   "weight": 2,
+   "added_at": "2027-01-01"
+  },
+  {
+   "category": "sec",
+   "keyword": "OpenRouter",
+   "weight": 2,
+   "added_at": "2027-01-01"
+  },
+  {
+   "category": "health",
+   "keyword": "혈당 관리 식단",
+   "weight": 2,
+   "added_at": "2027-01-01"
+  }
+ ],
  "exclude": [
   "광고",
   "홍보",
