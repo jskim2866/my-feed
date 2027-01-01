@@ -70,8 +70,8 @@ function removedTopics(){try{var v=JSON.parse(localStorage.getItem('myfeed:remov
   if(Array.isArray(old))return BASE_TOPICS.filter(function(k){return old.indexOf(k)<0});}catch(e){}return [];}
 function myTopics(){var r=removedTopics();return baseTopics().filter(function(k){return r.indexOf(k)<0});}
 function saveRemoved(v){localStorage.setItem('myfeed:removed',JSON.stringify(v));localStorage.removeItem('myfeed:topics');}
-function resetFeed(){if(!confirm('읽음·저장 표시를 모두 지울까요?'))return;
-  Object.keys(localStorage).filter(function(k){return k.indexOf('myfeed:')===0}).forEach(function(k){localStorage.removeItem(k)});
+function resetFeed(){if(!confirm('읽음 표시만 지울까요? 저장한 건 남습니다.'))return;
+  Object.keys(localStorage).filter(function(k){return k.indexOf('myfeed:read:')===0}).forEach(function(k){localStorage.removeItem(k)});
   render();}
 function toggleTopics(){var p=document.getElementById('topicPanel');p.style.display=p.style.display==='none'?'block':'none';renderTopics();}
 function renderTopics(){document.getElementById('topicList').innerHTML=myTopics().map(function(k,i){
