@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T09:41:38+09:00",
+ "updated_at": "2027-01-02T11:42:30+09:00",
  "topics": [
   "KEC 전기설비규정",
   "소상공인 지원",
@@ -7,7 +7,9 @@
   "평택 아산",
   "해외직구 경비처리",
   "사업자 차량 부가세",
-  "가열식 가습기"
+  "가열식 가습기",
+  "불면증",
+  "Microsoft Copilot"
  ],
  "items": [
   {
@@ -20,17 +22,6 @@
    "summary": "김환연 부평구의회 의장 신년사 \"민생경제·소상공인 지원 살필 것\"  국제뉴스",
    "score": 2,
    "id": "6e5173701a5a"
-  },
-  {
-   "title": "AI ‘버드’ 연동 vs ‘단골’ 범위 확장… 네카오, 소상공인 지원 강화 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRUFuQlNSR1pQYnRhcEF3Q2VSbzRzZ19hVGxDY3hyNTJkbWZ4OU9keHBHSmd1VTdGQnJwOGpkRU1IYWZyWEJRZV9ESTFjbjdjZjcwMWRJeWEwa00xcnNfT0RnbHdSTFA3Z2c?oc=5",
-   "source": "Google뉴스:소상공인 지원",
-   "category": "tax",
-   "grade": 2,
-   "published": "Thu, 31 Dec 2026 01:09:08 GMT",
-   "summary": "AI ‘버드’ 연동 vs ‘단골’ 범위 확장… 네카오, 소상공인 지원 강화  천지일보",
-   "score": 2,
-   "id": "66140f200166"
   },
   {
    "title": "동작구, 소상공인 지원센터 기능 강화 - 시민일보",
@@ -53,28 +44,6 @@
    "summary": "카카오, 소상공인 지원 사업 '프로젝트 단골' 확대 성과  뉴스핌",
    "score": 2,
    "id": "3fc70958e1a7"
-  },
-  {
-   "title": "둔포면 주민 1516명 평택비행장 소음 피해 보상길 열려 - 대전일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmNmM5T0dmc2RSaVlyNzhQZTdTZzBTVVJ4NHBQRXFpUWw2NmNkVU9EUzhmeGJnLWMxVXd4QmZfQVZBSXNlS2FhYk1JWWItbGl2d21wczlIVXowd25tVC0zVEx4M1ZIMTJ0VW5kcjdZTdIBc0FVX3lxTFAzV1lVZ0VaRW84cVF3bUtMcFdEM0xPUGV2ZXRvZ3BFZ0VOa0dFekVWZlhLWjkzU2J4S1lLRXVIT1Zpd3Z3WHJyNWJjY3JCN2pBV3o4aDhXeDZZcWR4TXZzenhuSDNIblR6Q1Q2SEx4UnUtams?oc=5",
-   "source": "Google뉴스:평택 아산",
-   "category": "life",
-   "grade": 2,
-   "published": "Wed, 30 Dec 2026 04:39:00 GMT",
-   "summary": "둔포면 주민 1516명 평택비행장 소음 피해 보상길 열려  대전일보",
-   "score": 2,
-   "id": "c8c0c44d7e02"
-  },
-  {
-   "title": "당진~청주 고속도로 인주~염치 7.1km 31일 개통…익산~평택선·경부선 고속도로로 잇는다 - 어반톡",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ENndxb3NuNjVjZjlYN1F4X0tveUplQmlnM1BaQ2tOanlrRzY4OWFrRlRlTmdfZWZQNDVackFobUJVV1JrS1NWaEljX1Y0a0d2Z0FMTGNn?oc=5",
-   "source": "Google뉴스:평택 아산",
-   "category": "life",
-   "grade": 2,
-   "published": "Wed, 30 Dec 2026 02:28:39 GMT",
-   "summary": "당진~청주 고속도로 인주~염치 7.1km 31일 개통…익산~평택선·경부선 고속도로로 잇는다  어반톡",
-   "score": 2,
-   "id": "cd6b1a6590fd"
   },
   {
    "title": "아산 둔포면 평택비행장 소음대책지역 3.2배 확대…주민 1516명 보상 대상 - 신아일보",
@@ -110,15 +79,26 @@
    "id": "06bcd13db0e3"
   },
   {
-   "title": "[금융 HOT 뉴스] “프리랜서 세금 덜 떼고, 카드공제는 그대로”… 2027년 달라지는 사장님 세금 - 비즈월드",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5idmlwbWFGeTFUekFUckdLdXNIS2Y1eXg3WVI4d3BNYTI4dmRwc0MwQ0lTdnFzMlBBY2tJd2pad1kzd0l6YUk5MkI3aUJMZEpqZ1NqSllJVW1pVHlscEFDRm9odmF5SW5ueXcw?oc=5",
-   "source": "Google뉴스:개인사업자 세금",
-   "category": "tax",
+   "title": "불면증 약 '데이비고', 판매 첫 달 주간 점유율 최고 24.1% - 메디파나뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JRXJjTjQyVHdSaFRvRDhKZTRmSjl3YS1uSDlpX2lvcFp4N3FUTl92dDZFNk4ySVBubC1td1hpbU90M0ZuSFZkbzVxTFljWjZOY3JJdEp5aEhEZS1tZXFMai1qM0lsWVZJRS1n?oc=5",
+   "source": "Google뉴스:불면증",
+   "category": "health",
    "grade": 2,
-   "published": "Mon, 28 Dec 2026 06:31:00 GMT",
-   "summary": "[금융 HOT 뉴스] “프리랜서 세금 덜 떼고, 카드공제는 그대로”… 2027년 달라지는 사장님 세금  비즈월드",
+   "published": "Mon, 28 Dec 2026 21:01:00 GMT",
+   "summary": "불면증 약 '데이비고', 판매 첫 달 주간 점유율 최고 24.1%  메디파나뉴스",
    "score": 2,
-   "id": "c8460bb06eb6"
+   "id": "b2ffe677bdf3"
+  },
+  {
+   "title": "\"졸피뎀 한계 넘은 오렉신 차단제, 불면증 치료 게임 체인저\" - 메디칼타임즈",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhNTUwQXlOVl9SM0RKRDI1UGNrZ3Q3dUlTMHl1R05iWm5ObEJzRFdDdkttVUpFQ1Vac3Q0YU5RclUtZlBUa1dEVUs4NnFVQjZjekI4b3hxVG9fZTFXLVBfSHpIal9VQm8?oc=5",
+   "source": "Google뉴스:불면증",
+   "category": "health",
+   "grade": 2,
+   "published": "Mon, 28 Dec 2026 17:14:43 GMT",
+   "summary": "\"졸피뎀 한계 넘은 오렉신 차단제, 불면증 치료 게임 체인저\"  메디칼타임즈",
+   "score": 2,
+   "id": "0a17a815509c"
   },
   {
    "title": "[새해 달라지는 세금제도] 월급부터 월세·사업소득까지…절세 공식 바뀐다 - 대한데일리",
@@ -154,6 +134,39 @@
    "id": "b9f464bc6672"
   },
   {
+   "title": "리퍼, THE TEM 저소음 통세척 올스텐 가열식 가습기, TEM-1700HH, 화이트, 1개 - toss.im",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OaFYxWmtzUmhhelZwYV9VbURqWmwzYnBxWnhUbEVKcXJOUHlzTmdHa3ZMOGtkY0hFbl9wbExhemg?oc=5",
+   "source": "Google뉴스:가열식 가습기",
+   "category": "life",
+   "grade": 2,
+   "published": "Mon, 21 Dec 2026 10:13:15 GMT",
+   "summary": "리퍼, THE TEM 저소음 통세척 올스텐 가열식 가습기, TEM-1700HH, 화이트, 1개  toss.im",
+   "score": 2,
+   "id": "7e0241a1554d"
+  },
+  {
+   "title": "쿠첸 ‘가열식 가습기’, 건조한 겨울 실내 공기 쾌적하게 外…경동나비엔·위닉스 '온도 습도'챙겨야 - 서울뉴스통신",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBONG14OUxXd0Q3ZXVEcVhOcWIzeTJVVktfLWZZTkV1Nl9MVDM0U0JRbnUtcVhBNnVnYWwwc3VLYU1KZVdiRWw5TEJmYm1DbV8ycllidFQ4TmRqSnFDS2xDZ2hSX3NuU01ySUpfcg?oc=5",
+   "source": "Google뉴스:가열식 가습기",
+   "category": "life",
+   "grade": 2,
+   "published": "Sun, 20 Dec 2026 14:40:24 GMT",
+   "summary": "쿠첸 ‘가열식 가습기’, 건조한 겨울 실내 공기 쾌적하게 外…경동나비엔·위닉스 '온도 습도'챙겨야  서울뉴스통신",
+   "score": 2,
+   "id": "73bfc9581365"
+  },
+  {
+   "title": "CVE-2025-32711 취약점: Microsoft 365 Copilot의 “EchoLeak” 결함이 AI 에이전트에 대한 제로 클릭 공격을 가능하게 할 수 있다 - SOC Prime",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qdVBINmhKUFBJWDUyaXlDNVpqX1lvcG43cVJfTWxfZ3hJbUNoRXN2eVJHUUxMTklzQVFwNGpSRW0yb3pxMTVFZ3NMT0gwWV9fM19PSzRQNkx3RWZYdVZ1SFpPb3JCTG1KZ2J0OXVhZ3dGUnF2ekNTLUJuRDc?oc=5",
+   "source": "Google뉴스:Microsoft Copilot",
+   "category": "sec",
+   "grade": 2,
+   "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+   "summary": "CVE-2025-32711 취약점: Microsoft 365 Copilot의 “EchoLeak” 결함이 AI 에이전트에 대한 제로 클릭 공격을 가능하게 할 수 있다  SOC Prime",
+   "score": 2,
+   "id": "52745d0335ee"
+  },
+  {
    "title": "전기산업연합회, 전기설비기술기준‧KEC 71건 제·개정 추진 - 에너지타임즈",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSWw0dEVpX2ZMeHB3SWMxQWdOVWFyY1B5c0FXZkZtZmhVYkdya2Q0MnY2UkVVOVB2ZktFSktUVDhpTmxZU1dvV3cyd1o5RXJHWXVodUdUX1NsbnVXSEQ3cG1ReG9oV3VEbk5seQ?oc=5",
    "source": "Google뉴스:KEC 전기설비규정",
@@ -176,26 +189,59 @@
    "id": "0b654d35fb2a"
   },
   {
-   "title": "‘26년도 제2차 한국전기기술기준위원회’ 개최…전기설비기술 기준 제·개정 - 한국원자력신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TemZNTEU0dUsyWnlzdGs1ZEJielI4aXZ6RWQ1QWl3THRyRlkwQ2pNUHpOMnVHMWoyNi1JQTdob3lld2NxQW9UTUlmb0h6ZHJ6QVlfeTZ2aEZvSHBoLW4xR2lRQ005ZkHSAWtBVV95cUxPbGdmdlM0NFBmVjhVRnhuYmtxMDMyM1hjWGZJV2JMRUhpVXJ5ckswQlJsTWl3YkxyMTlISGF3SUdOZTVDM0Z3dktwZFZtMFk5S2xXQkRBalU4SU90MlhualFNVmdPQjdwdkZzZw?oc=5",
-   "source": "Google뉴스:KEC 전기설비규정",
-   "category": "elec",
+   "title": "이제 Microsoft가 Copilot만 따로 판매해요, 365 구독 없이도 가능해요 - Korben",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3FMZmJkOWxnQUQweHYtYUJJREVDUWN5VXFoMjRCRlV4MHBkWEJ2WlRreENVSWFqTVlQRC1qWC1LMFZmZnNRbE1rTGQxMmd0TUgwLWQ1MTk0RDdpeXJzVDdXNmo0dVR3VXVrT2J1SFRqai1UQ1ZFR0UzWUpWYjQ3aQ?oc=5",
+   "source": "Google뉴스:Microsoft Copilot",
+   "category": "sec",
    "grade": 2,
-   "published": "Mon, 14 Dec 2026 06:34:38 GMT",
-   "summary": "‘26년도 제2차 한국전기기술기준위원회’ 개최…전기설비기술 기준 제·개정  한국원자력신문",
+   "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+   "summary": "이제 Microsoft가 Copilot만 따로 판매해요, 365 구독 없이도 가능해요  Korben",
    "score": 2,
-   "id": "e79c89ecc4cb"
+   "id": "fddc942952e3"
   },
   {
-   "title": "전기산업 환경 변화 대응…전기설비 기술기준 71건 심의 - 인사이트N파워",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrLXNqZGxoQjVxMGVSazF2MkE5ckN4Rk8zNjd2UjRDeFR2OVZIczRNVGRHNWFuZWM0UVVmVmlZZlhkaUx5eUdhMC1uR05veGk2YmFzbGVGSW5mbnZwanZ6U01IaGFpZw?oc=5",
+   "title": "대한전기산업연합회, ‘2026년도 전기설비기술기준 기술세미나’ 개최 - 전기저널",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBETnN3MW41Z0RJSlY3R0hPemNFMHZXektUazh5ellMUjc3Q0dBRlNRd242SUs0cGZNNmE0TlljQWFkMExUMHF0X0NZSzlzSk1vanhnUUpwY1QyLWNLQTZXR0h3?oc=5",
    "source": "Google뉴스:KEC 전기설비규정",
    "category": "elec",
    "grade": 2,
-   "published": "Mon, 14 Dec 2026 06:09:53 GMT",
-   "summary": "전기산업 환경 변화 대응…전기설비 기술기준 71건 심의  인사이트N파워",
+   "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+   "summary": "대한전기산업연합회, ‘2026년도 전기설비기술기준 기술세미나’ 개최  전기저널",
    "score": 2,
-   "id": "f9769a6d8a45"
+   "id": "884186db3a11"
+  },
+  {
+   "title": "불면증 치료 새 기전 '데이비고'…각성 신호 차단에 주목 - 약사공론",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZaDQyRHd3bW9WSEhULVpZTF9mQV9hTDY3MlRNa1ZIbE5TSnRWN0Z5X2NPWVVFRElWVUxrWHo1QldqTTRza2tlNzlDbFFZNTY1ZUNGN09SaTF0RWNJVzE1WkVSZ3lNZDNUYi00OQ?oc=5",
+   "source": "Google뉴스:불면증",
+   "category": "health",
+   "grade": 2,
+   "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+   "summary": "불면증 치료 새 기전 '데이비고'…각성 신호 차단에 주목  약사공론",
+   "score": 2,
+   "id": "b84a870b6831"
+  },
+  {
+   "title": "쿠쿠, 가열식 가습기 출시…“7중 안전 장치 적용” - 전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LSGxKTlQyTzhzSWluSUtzVy1MMWZJUVlzdndjNUVzS3JhWVpwczBYVXk1N2gxTDBMZjFFa3BpM05PLW5KR3dEM0I3akswQQ?oc=5",
+   "source": "Google뉴스:가열식 가습기",
+   "category": "life",
+   "grade": 2,
+   "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+   "summary": "쿠쿠, 가열식 가습기 출시…“7중 안전 장치 적용”  전자신문",
+   "score": 2,
+   "id": "63102e039932"
+  },
+  {
+   "title": "비즈니스 성장을 위한 AI 에이전트 - 속도, 규모 및 결과를 위해 빌드됨 - Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbEpXSERncXVHSUJGT0JxbFE0WlRXVUxMMlVKcGRfbklSSEJkS0lJbEsxZnRQRmVZeC1PQzU2cG1TMjNlTWhGeVNUVWxmck9DMTR0c0NaTW1yV2sxQUlQWVNqdl9mTnZ0TENuMjc4Wl8wc2Vlc19zYmEtQ2xqSk4zdg?oc=5",
+   "source": "Google뉴스:Microsoft Copilot",
+   "category": "sec",
+   "grade": 2,
+   "published": "Fri, 16 Oct 2026 07:30:27 GMT",
+   "summary": "비즈니스 성장을 위한 AI 에이전트 - 속도, 규모 및 결과를 위해 빌드됨  Microsoft",
+   "score": 2,
+   "id": "0b8c74f17408"
   },
   {
    "title": "\"AI 구독부터 운영비까지\"…삼성카드, 맞춤형 BIZ 카드 출시 - 글로벌에픽",
@@ -220,17 +266,6 @@
    "id": "ec70801c5c5a"
   },
   {
-   "title": "세금 싸다고 신나게 픽업트럭 타다가 뒷통수 맞습니다 - 브런치",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uQWgzcEVId053eDNnRjI5b3dnMmlWVU5uclNHcXNXV0FpbV9VWkNVY0JvUU4tV3JZbEdRM1ZBcmQ1RndsQVRVRlh6WTVLZ2t1TFE?oc=5",
-   "source": "Google뉴스:사업자 차량 부가세",
-   "category": "tax",
-   "grade": 2,
-   "published": "Sun, 10 May 2026 07:00:00 GMT",
-   "summary": "세금 싸다고 신나게 픽업트럭 타다가 뒷통수 맞습니다  브런치",
-   "score": 2,
-   "id": "c6b9e6884c5d"
-  },
-  {
    "title": "동물병원 원장님들을 위한 2025년 귀속 종소세 절세 필승 전략 - 데일리벳",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbmpSeER5TXBJdlRUb05ER29QMWhoazMzZEIxSy1LNDNwZzBBTzdYQVZiamR0a3c5YTFmUURJMkRHWkZGQnM1Yzh5eTQ0MkZTZW5TQnBURW42VWM?oc=5",
    "source": "Google뉴스:해외직구 경비처리",
@@ -240,17 +275,6 @@
    "summary": "동물병원 원장님들을 위한 2025년 귀속 종소세 절세 필승 전략  데일리벳",
    "score": 2,
    "id": "a623db914eff"
-  },
-  {
-   "title": "개인사업자 부가세 신고ㅣ매입세액공제 어디까지 인정될까? - KB Think",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qNUt0cDN1aTF0VWJzdFJWSUFOTmdGaVlGTUhXanpwVFRCVmhCcHZOeVp5N1BVR2tycXRsTEpXdGdoaWFsME53MVJkazhxM2pYSjFIamkyMGNQSHhKNlpWUnpR?oc=5",
-   "source": "Google뉴스:사업자 차량 부가세",
-   "category": "tax",
-   "grade": 2,
-   "published": "Tue, 21 Apr 2026 07:00:00 GMT",
-   "summary": "개인사업자 부가세 신고ㅣ매입세액공제 어디까지 인정될까?  KB Think",
-   "score": 2,
-   "id": "2c2cb8babdbf"
   },
   {
    "title": "차봇모터스, 픽업트럭 '램(Ram) 1500' 가격 공개 및 사전 계약 개시 - 오토뷰",
@@ -264,17 +288,6 @@
    "id": "d5f63709b5c7"
   },
   {
-   "title": "‘해외 결제 2강’ 하나카드 vs 현대카드, 엇갈린 전략 ‘눈길’ - 인사이트코리아",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xdFVUeERHVGNyN1JTNlUtRVl3T0x1U0JWR2xpZENoakpyb2YtUE9TQk1EcG93cGtWM2RxcmFmeXkxZjRoT2JzMkRnampiQUlTQjJwaXVmOHd1cndCdmVIQUt2RDAySGJ1eTdIam8tcDBYSVXSAXdBVV95cUxONjFwcGxWcmx0Z0dnaHZkaV9jUkxjOW15OVZ5SWVXd013aXEzNTBvTlZvTmN1c0s4TGUySVdmbW1UTHppV2NFc0ZNeTBBYUVpS3RkZTZNNVViTGIxZ19ZSWJhR2FycFJYYUpaSExzanFCM0JBOXlScw?oc=5",
-   "source": "Google뉴스:해외직구 경비처리",
-   "category": "tax",
-   "grade": 2,
-   "published": "Mon, 09 Mar 2026 07:00:00 GMT",
-   "summary": "‘해외 결제 2강’ 하나카드 vs 현대카드, 엇갈린 전략 ‘눈길’  인사이트코리아",
-   "score": 2,
-   "id": "b69e2dfdb7c5"
-  },
-  {
    "title": "부가세 신고 골치 않는 자영업자…자동차만 잘 사도 절세효과 - 한국경제",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CMHVvaU9yZUZhZFpWS2lhZTg5dm9rZ1k3NENtOVo1U2Q3dF9jWl9hVTFQVTBOVkVxcEswV3BzVkVyODZaWTFMNldDTGJhbGR2OUZsX3MxZUxEdw?oc=5",
    "source": "Google뉴스:사업자 차량 부가세",
@@ -286,280 +299,269 @@
    "id": "84c020dac7df"
   },
   {
-   "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
+   "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210663",
    "source": "데일리시큐",
    "category": "sec",
    "grade": 3,
-   "published": "2027-01-01 20:00:30",
-   "summary": "연세대학교 내부 데이터를 탈취했다고 주장한 랜섬웨어 조직 옵소프트(OBSOFT)의 다크웹 게시물이 지난 12월 30일 공개 예고 상태에서 공개(Published) 상태로 변경된 것으로 파악됐다. 다만 공격 조직이 탈취했다고 주장한 420.86GB 규모의 데이터 전체가 실제 공개됐는지는 확인되지 않았다.■ 다크웹 게시물 상태 변경…파일 수 7,000개 이상 표시해외 사이버 위협 인텔리전스 플랫폼 쓰렛클러스터(ThreatCluster)의 수집 기록에 따르면, 옵소프트의 연세대 관련 게시물에 표시된 파일 수와 공개 상태가 지난 12월 3",
+   "published": "2027-01-02 10:35:41",
+   "summary": "서버 원격 접속과 파일 전송에 쓰이는 오픈SSH가 2026년 12월 28일 보안 결함을 수정한 10.7을 공개했다.리눅스 등 여러 운영체제에서 사용하는 포터블판의 버전 표기는 10.7p2다. 프로젝트는 보안 수정 목록의 첫 세 항목을 제외하면 상당수 결함은 영향이 제한적이거나 특정 설정과 조건이 겹칠 때 발생한다고 설명했다.서버 관리자가 업데이트 뒤 확인할 변화 중 하나는 기존 SSH 연결의 재사용이다. 배포나 백업을 자동화할 때는 명령을 실행할 때마다 새로 로그인하는 부담을 줄이기 위해 이미 맺은 연결을 여러 작업이 공유하기도 한",
    "score": 3,
-   "id": "58fd1fe26567"
+   "id": "65770558e544"
   },
   {
-   "title": "미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210654",
-   "source": "데일리시큐",
-   "category": "sec",
-   "grade": 3,
-   "published": "2027-01-01 13:15:42",
-   "summary": "미국 국립표준기술연구소(NIST)가 2026년 12월 30일 양자내성암호(PQC) 전환 일정을 개정했다. 가장 먼저 교체를 권고한 대상은 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호다.NIST는 이들 방식을 발표 즉시 ‘사용 비권장’으로 분류했고, 2028년 1월 1일부터는 새로운 정보를 보호하는 용도로 사용을 허용하지 않기로 했다. RSA와 P-384 이상 타원곡선 암호는 2029년 1월 1일부터 사용 비권장 단계에 들어간다.이번 개정은 미 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 국가안보국(N",
-   "score": 3,
-   "id": "3ca704931142"
+   "title": "세금 싸다고 신나게 픽업트럭 타다가 뒷통수 맞습니다 - 브런치",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uQWgzcEVId053eDNnRjI5b3dnMmlWVU5uclNHcXNXV0FpbV9VWkNVY0JvUU4tV3JZbEdRM1ZBcmQ1RndsQVRVRlh6WTVLZ2t1TFE?oc=5",
+   "source": "Google뉴스:사업자 차량 부가세",
+   "category": "tax",
+   "grade": 2,
+   "published": "Thu, 01 Jan 1970 00:00:00 GMT",
+   "summary": "세금 싸다고 신나게 픽업트럭 타다가 뒷통수 맞습니다  브런치",
+   "score": 2,
+   "id": "c6b9e6884c5d"
   },
   {
-   "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210653",
+   "title": "일본 자동차 제조사 마쓰다 인증 서버 침해…임직원·협력사 계정정보 최대 1만 831건 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210662",
    "source": "데일리시큐",
    "category": "sec",
    "grade": 3,
-   "published": "2027-01-01 13:07:11",
-   "summary": "누적회원 124만 명, 누적 거래금액 2조 원 규모의 디지털 상품거래 플랫폼 ‘비단(Bdan)’에서 외부 해킹으로 고객 개인정보와 거래·자산정보 등이 유출됐을 가능성이 제기됐다. 특히 이용자의 로그인 상태를 유지하는 인증 토큰도 유출 가능 항목에 포함돼 추가적인 계정 도용과 부정거래 발생 여부가 주목된다.1일 데일리시큐가 비단 공식 홈페이지를 확인한 결과, 운영사인 비단골드(대표 김상민)는 지난해 12월 31일 개인정보 유출 관련 안내문을 게시하고 외부의 불법적인 시스템 접근으로 일부 고객의 개인정보가 유출됐을 가능성이 있다고 밝혔",
+   "published": "2027-01-02 10:33:09",
+   "summary": "일본 자동차 제조사 마쓰다가 사내 인증 서버에서 외부인의 무단 접근을 확인하고 관련 계정의 비밀번호를 초기화했다. 마쓰다는 2026년 12월 30일 일본어 공지를 통해 본사와 국내외 그룹사, 판매사, 업무 위탁업체를 포함한 거래처 임직원 등의 계정정보 최대 1만 831건이 유출됐을 가능성이 있다고 밝혔다. 회사 조사 결과, 공격자는 12월 24~25일 시스템 취약점을 악용해 인증 서버에 접근했다. 마쓰다는 해당 서버가 참조하는 계정정보를 취득하려 한 흔적을 발견하고 25일 외부 접속을 차단했다. 27일 새로운 의심 통신이 탐지되자",
    "score": 3,
-   "id": "233ccc657093"
+   "id": "8eeaf73ddf0a"
   },
   {
-   "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+   "title": "미 버지니아주, 주정부 기관 겨냥한 사이버 공격에 비상사태 선포…주방위군 투입",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210661",
    "source": "데일리시큐",
    "category": "sec",
    "grade": 3,
-   "published": "2027-01-01 13:02:20",
-   "summary": "IT 서비스 전문기업 웅진에서 발생한 개인정보 유출 사고와 관련해 전·현직 임직원의 업무시스템 계정 비밀번호도 유출된 사실이 추가로 확인됐다.1일 데일리시큐가 웅진IT 공식 홈페이지를 확인한 결과, 회사는 지난해 12월 23일 게시한 개인정보 유출 안내문을 31일 수정하고 WPMS 계정의 암호화된 비밀번호가 추가로 유출됐다고 밝혔다.■ 전·현직 임직원 개인정보 유출…전체 사용자 비밀번호 초기화웅진에 따르면 개인정보 유출 사고는 2026년 12월 10일 발생한 것으로 추정된다. 외부 공격자의 불법적인 접근으로 회사가 관리하던 일부 전",
+   "published": "2027-01-02 10:28:10",
+   "summary": "미국 버지니아주가 여러 주정부 기관에 영향을 미친 사이버 공격에 대응해 비상사태를 선포했다. 애비게일 스팬버거 주지사는 2026년 12월 31일 행정명령 27호에 서명하고 주정부와 지방정부에 가용 자원을 동원해 공격 대응과 복구에 나서도록 지시했다. 행정명령에 따라 버지니아주는 주방위군 인력을 사이버보안 작전에 투입하고 긴급 조달과 대응·복구 비용 지원을 허용했다. 주정부 기관과 관련된 사이버 사고 및 위협은 주 사이버센터를 통해 대응을 조정하도록 했다. 여러 기관에 사고가 겹쳤을 때 인력과 예산을 필요한 곳에 신속하게 배정하고 필",
    "score": 3,
-   "id": "fba048fba6c4"
-  },
-  {
-   "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210651",
-   "source": "데일리시큐",
-   "category": "sec",
-   "grade": 3,
-   "published": "2027-01-01 12:56:00",
-   "summary": "연세대학교에서 개인정보 유출 사고가 잇따르고 있는 가운데 미래캠퍼스에서도 외부 해킹 공격으로 구성원들의 주민등록번호와 학적정보 등이 유출된 사실이 확인됐다.1일 데일리시큐가 연세대학교 미래캠퍼스 공식 홈페이지를 확인한 결과, 대학 측은 지난해 12월 31일 ‘개인정보 유출 사실 안내 및 사과문(미래캠퍼스)’을 게시하고 외부 비인가자의 교내 홈페이지 불법 접근으로 일부 구성원의 개인정보가 유출됐다고 밝혔다.특히 이번 사고 발생 시점은 12월 29일로, 앞서 12월 24일 발생한 연세대학교 대표 홈페이지 및 연세포털 침해사고와는 시점이",
-   "score": 3,
-   "id": "5b4ee825cb91"
+   "id": "142357f2fd89"
   }
  ],
  "news": [
   {
-   "title": "[속보] UAE \"미사일 위협 감지\" <로이터>",
-   "link": "https://www.yna.co.kr/view/AKR20270102024600108",
+   "title": "日, '어린이 입맛' 줄고 쓴맛 즐겨…맞벌이 증가·코로나 영향",
+   "link": "https://www.yna.co.kr/view/AKR20270102037500073",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:33:10 +0900",
+   "published": "Sat, 2 Jan 2027 11:39:42 +0900",
+   "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본인들 사이에서 달거나 짠맛을 좋아하는 비율은 줄어든 반면 쓴맛 선호도는 상승한 것으로 나타났다. 이는 어...",
+   "id": "906bec10470b",
+   "score": 4
+  },
+  {
+   "title": "전남광주시, 지역사랑상품권 3조1천억 규모로 확대",
+   "link": "https://www.yna.co.kr/view/AKR20270102037800054",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:36:00 +0900",
+   "summary": "(전남광주=연합뉴스) 장덕종 기자 = 전남광주통합특별시는 올해 지역사랑상품권 발행을 3조1천억원 규모로 확대한다고 2일 밝혔다.",
+   "id": "a72dabad6177",
+   "score": 4
+  },
+  {
+   "title": "충남 태안에 대설주의보…보령도서에 대설주의보 유지",
+   "link": "https://www.yna.co.kr/view/AKR20270102037700527",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:33:12 +0900",
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 11시 30분을 기해 태안에 대설주의보를 발효한다고 밝혔다.",
+   "id": "6b0722f78229",
+   "score": 4
+  },
+  {
+   "title": "전북 부안위도면에 대설경보…정읍 등 5곳 대설주의보 유지",
+   "link": "https://www.yna.co.kr/view/AKR20270102037600527",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:32:53 +0900",
+   "summary": "(전주=연합뉴스) 기상청은 2일 오전 11시 30분을 기해 부안위도면에 대설경보를 발효한다고 밝혔다.",
+   "id": "26e0cfab50a3",
+   "score": 4
+  },
+  {
+   "title": "러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장",
+   "link": "https://www.yna.co.kr/view/AKR20270102037200009",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:32:20 +0900",
+   "summary": "(서울=연합뉴스) 고일환 기자 = 러시아와 우크라이나의 새해맞이 휴전이 종료됐다고 1일(현지시간) 로이터 통신과 AFP 통신이 보도했다.",
+   "id": "6941a8f00883",
+   "score": 4
+  },
+  {
+   "title": "JYP 설립 30주년 맞아…박진영 \"꿈이 조금씩 현실 돼 행복\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102036300005",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:31:12 +0900",
+   "summary": "(서울=연합뉴스) 김선우 기자 = 그룹 원더걸스, 트와이스, 스트레이 키즈 등 많은 K팝 스타를 배출한 가요 기획사 JYP엔터테인먼트(이하 JY...",
+   "id": "3b369ae57f6f",
+   "score": 4
+  },
+  {
+   "title": "[속보] 트럼프 \"이란 최고지도자·혁수대 수장 회의 추정 장소 공습\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102037300071",
+   "source": "연합뉴스",
+   "category": "news",
+   "grade": 4,
+   "published": "Sat, 2 Jan 2027 11:31:04 +0900",
    "summary": "(",
-   "id": "9aa43d420f4b",
+   "id": "1839f3653154",
    "score": 4
   },
   {
-   "title": "中법원, 헝다부동산 파산 선고…채권액 240조원 규모",
-   "link": "https://www.yna.co.kr/view/AKR20270102023800009",
+   "title": "'눈 타박상' 버밍엄 백승호, 2경기째 결장…\"몇 주 못 뛸 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102036700007",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:30:58 +0900",
-   "summary": "(서울=연합뉴스) 이상현 기자 = 중국 법원이 부동산 위기의 상징으로 꼽히는 헝다(恒大·에버그란데)의 핵심 자회사에 파산을 선고했다.",
-   "id": "2532f8ab38fe",
+   "published": "Sat, 2 Jan 2027 11:29:42 +0900",
+   "summary": "(서울=연합뉴스) 배진남 기자 = 눈 부위에 타박상을 당해 전열에서 이탈한 미드필더 백승호(버밍엄 시티)의 그라운드 복귀에 시간이 좀 더 걸릴 ...",
+   "id": "c49761cf81af",
    "score": 4
   },
   {
-   "title": "충북도, '농식품·관광 연계' K-미식 체험벨트 조성 추진",
-   "link": "https://www.yna.co.kr/view/AKR20261231138500064",
+   "title": "'꼴찌의 반란' 여자배구 신생팀 SOOP, 창단 첫 연승의 원동력은",
+   "link": "https://www.yna.co.kr/view/AKR20270102036400007",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:30:01 +0900",
-   "summary": "(청주=연합뉴스) 전창해 기자 = 충북도는 지역의 우수 농식품과 관광을 연계해 체험상품을 발굴하는 'K-미식 체험벨트 조성사업'을 추진한다고 2...",
-   "id": "0e3023a141cb",
+   "published": "Sat, 2 Jan 2027 11:27:52 +0900",
+   "summary": "(서울=연합뉴스) 이은정 기자 = 여자 프로배구 신생 구단 SOOP의 기세가 심상치 않다.",
+   "id": "d685ad1b9a42",
    "score": 4
   },
   {
-   "title": "[테크톡노트] 기지국 넘어 우주로…'6G 시대' 여는 스타링크의 부상",
-   "link": "https://www.yna.co.kr/view/AKR20261231147000017",
+   "title": "[美 이란공격 재개] 트럼프 \"공격 계속…곡괭이산 타격 가능성 매우 커\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102036600071",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:30:00 +0900",
-   "summary": "(서울=연합뉴스) 오지은 기자 = 산간이나 망망대해 한가운데서도 안테나 없이 스마트폰이 곧바로 인공위성과 연결되는 시대가 다가오고 있다.",
-   "id": "3a238d714819",
+   "published": "Sat, 2 Jan 2027 11:21:59 +0900",
+   "summary": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 1일(현지시간) 이란에 대한 공습이 계속될 것이라면서 '곡괭이산'으로 불리는 ...",
+   "id": "cac22b0fd850",
    "score": 4
   },
   {
-   "title": "[美 이란공격 재개] \"최고지도자 모즈타바 하메네이 공습 표적\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102021900072",
+   "title": "시진핑 \"부패는 당의 최대 위험\"…5중전회 연설문 공개",
+   "link": "https://www.yna.co.kr/view/AKR20270102035800009",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:28:44 +0900",
-   "summary": "(뉴욕=연합뉴스) 임수정 특파원 = 미국과 이스라엘이 새해 첫날 이란에 대한 대규모 군사작전을 재개한 가운데 아야톨라 모즈타바 하메네이 이란 최...",
-   "id": "401425e2b5a9",
+   "published": "Sat, 2 Jan 2027 11:21:50 +0900",
+   "summary": "(서울=연합뉴스) 이상현 기자 = 시진핑 중국 국가주석이 작년 10월 열린 중국공산당 제20기 중앙위원회 제5차 전체회의(20기 5중전회) 연설...",
+   "id": "3aff5da162fb",
    "score": 4
   },
   {
-   "title": "[美 이란공격 재개] 英총리, 공습직전 트럼프와 통화…무력 외 대안 촉구",
-   "link": "https://www.yna.co.kr/view/AKR20270102022900009",
+   "title": "[美 이란공격 재개] \"미국, 이란 곡괭이산 타격\"<이스라엘 매체>",
+   "link": "https://www.yna.co.kr/view/AKR20270102036200009",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:27:00 +0900",
-   "summary": "(서울=연합뉴스) 김용래 기자 = 앤디 버넘 영국 총리가 1일(현지시간) 미국의 이란 공습 재개 직전 이뤄진 도널드 트럼프 미국 대통령과의 통화...",
-   "id": "7e9b619a3bde",
+   "published": "Sat, 2 Jan 2027 11:21:11 +0900",
+   "summary": "(서울=연합뉴스) 오수진 기자 = 미국이 1일(현지시간) 전격적으로 이란 공습을 재개한 가운데 이란 중부 이스파한주 나탄즈 핵시설 인근 '곡괭이...",
+   "id": "63c49b7619f2",
    "score": 4
   },
   {
-   "title": "이란군 \"美·이스라엘 공격에 압도적·결정적 대응 개시\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102022700099",
+   "title": "[美 이란공격 재개] 유가 재급등 우려…브렌트유 100달러 재돌파하나",
+   "link": "https://www.yna.co.kr/view/AKR20270102036000009",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:25:29 +0900",
-   "summary": "(요하네스버그=연합뉴스) 나확진 특파원 = 이란군이 미국과 이스라엘의 자국 공격을 공식 확인하고 대응에 나섰다고 밝혔다.",
-   "id": "67b27f074038",
+   "published": "Sat, 2 Jan 2027 11:20:14 +0900",
+   "summary": "(서울=연합뉴스) 장재은 기자 = 미국과 이스라엘이 1일(현지시간) 이란을 다시 타격함에 따라 국제유가가 다시 가파르게 치솟을 수 있다는 우려가...",
+   "id": "0763dfb57eb0",
    "score": 4
   },
   {
-   "title": "[신년사] SK 곽노정 CEO \"AI가 세상 바꾸는 속도보다 더 빨리 변해야\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102022600003",
+   "title": "여자 아이스하키, 세대 간 빙판 교류로 국제대회 본격 준비",
+   "link": "https://www.yna.co.kr/view/AKR20270102036500007",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:22:35 +0900",
-   "summary": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스[000660]의 곽노정 대표이사(CEO)가 시장 변동과 불확실성이 더욱 커지는 상황에서 변화의 속...",
-   "id": "f52d26328fb3",
+   "published": "Sat, 2 Jan 2027 11:17:15 +0900",
+   "summary": "(서울=연합뉴스) 이대호 기자 = 한국 여자 아이스하키가 세대를 아우르는 교류로 2027년 국제대회를 향한 본격적인 준비에 나섰다.",
+   "id": "8d202bfcaf76",
    "score": 4
   },
   {
-   "title": "전남광주 통합지원금 '나눠먹기' 우려 속 시군 유치 경쟁",
-   "link": "https://www.yna.co.kr/view/AKR20261231076500054",
+   "title": "[美 이란공격 재개] 외교부, 재외국민보호 대책회의로 상황점검",
+   "link": "https://www.yna.co.kr/view/AKR20270102036100504",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:20:01 +0900",
-   "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주 행정통합의 시너지 창출을 위해 마련된 최대 20조원의 정부 지원금이 시군별 숙원사업 해결을 위한 ...",
-   "id": "69361f8dab25",
+   "published": "Sat, 2 Jan 2027 11:17:09 +0900",
+   "summary": "(서울=연합뉴스) 김지헌 기자 = 외교부는 미국의 이란 공습과 관련해 2일 오후 임웅순 장관 주재로 재외국민보호 대책회의를 열 것이라고 밝혔다.",
+   "id": "cdb3f2d8521c",
    "score": 4
   },
   {
-   "title": "춘천 '화동 2571'에 상설 야외공연장 조성…먹거리·공연 한곳에",
-   "link": "https://www.yna.co.kr/view/AKR20261231139600062",
+   "title": "[美 이란공격 재개] 이스라엘 총리 \"앞으로 며칠 힘든 시기…작전 길어질수도\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102027651108",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:20:01 +0900",
-   "summary": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시 의암호 수변에 자리한 먹거리 복합문화공간 '화동 2571'에 상설 야외공연장이 들어선다.",
-   "id": "43a4aa43361b",
+   "published": "Sat, 2 Jan 2027 11:14:08 +0900",
+   "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 가디 아이젠코트 이스라엘 총리는 2일(현지시간) 미국과 함께 이란을 공격했다고 밝혔다.",
+   "id": "314a7d751aac",
    "score": 4
   },
   {
-   "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
-   "link": "https://www.yna.co.kr/view/AKR20270102019500005",
+   "title": "충남 보령도서에 대설주의보…천안·계룡에 한파주의보 유지",
+   "link": "https://www.yna.co.kr/view/AKR20270102035900527",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:16:35 +0900",
-   "summary": "(서울=연합뉴스) 고가혜 기자 = 헝클어진 반곱슬머리에 동그란 안경, 이마에 번개 모양 흉터가 새겨진 11세 소년 해리 포터가 25년 만에 돌아...",
-   "id": "b13ea89c48be",
+   "published": "Sat, 2 Jan 2027 11:13:06 +0900",
+   "summary": "(대전=연합뉴스) 기상청은 2일 오전 11시 10분을 기해 보령도서에 대설주의보를 발효한다고 밝혔다.",
+   "id": "3b57066b3d17",
    "score": 4
   },
   {
-   "title": "24세 브라질 축구선수, 훈련 중 머리 다친 뒤 2주 만에 사망",
-   "link": "https://www.yna.co.kr/view/AKR20270102022100007",
+   "title": "[동정] 강호동 농협중앙회장, 새해 첫날 임직원들과 남산행",
+   "link": "https://www.yna.co.kr/view/AKR20270102035600030",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:16:06 +0900",
-   "summary": "(서울=연합뉴스) 배진남 기자 = 남아프리카공화국 프로 리그에서 뛰는 24세의 브라질 축구선수가 훈련 중 머리를 크게 다친 뒤 약 2주 만에 숨...",
-   "id": "3ff76dd187b8",
+   "published": "Sat, 2 Jan 2027 11:10:01 +0900",
+   "summary": "▲ 농협중앙회는 강호동 회장이 범농협 임직원들과 정미년 새해 첫날 서울 남산 하늘숲길에서 화합과 소통의 시간을 갖고, 올해 사업 목표 달성 의지...",
+   "id": "09f8420e27f5",
    "score": 4
   },
   {
-   "title": "\"겨울방학때 놀며 배워요\"…울주선바위도서관, 특강·독서교실",
-   "link": "https://www.yna.co.kr/view/AKR20261231043600057",
+   "title": "北매체 \"美 불량배 행태에 국제질서 붕괴…힘 떠나 평화 없어\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102032900504",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:10:00 +0900",
-   "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주선바위도서관은 오는 12일부터 2월 27일까지 겨울방학특강 및 겨울독서교실을 운영한다고 2일 밝혔다.",
-   "id": "0530a5dba4b1",
+   "published": "Sat, 2 Jan 2027 11:08:51 +0900",
+   "summary": "(서울=연합뉴스) 권수현 기자 = 북한 관영매체가 2일 미국이 쿠바 공습 등 주권 유린 행위를 일삼는 '불량배 행태'를 보인다고 비판하고 '힘없...",
+   "id": "e0adfbc7c9c0",
    "score": 4
   },
   {
-   "title": "이란, 반정부시위 1주년 앞두고 33명 체포…\"美·이스라엘 용병\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102021800009",
+   "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\" <AFP>",
+   "link": "https://www.yna.co.kr/view/AKR20270102035000108",
    "source": "연합뉴스",
    "category": "news",
    "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:09:56 +0900",
-   "summary": "(서울=연합뉴스) 고일환 기자 = 이란 당국이 대규모 반정부 시위 1주년을 앞두고 시위 관련자 33명을 체포했다고 AFP 통신이 1일(현지시간)...",
-   "id": "26876bd9ce30",
-   "score": 4
-  },
-  {
-   "title": "경남교육연수원, 새해 맞춤형 교육 강화…공무원 연수 기회 확대",
-   "link": "https://www.yna.co.kr/view/AKR20261231136900052",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:09:00 +0900",
-   "summary": "(창원=연합뉴스) 김동민 기자 = 경남도교육청 교육연수원은 지방공무원과 교육공무직원 등의 실무 역량을 높이기 위해 새해 맞춤형 교육을 강화하고 ...",
-   "id": "e3ead835ef9a",
-   "score": 4
-  },
-  {
-   "title": "[속보] 美당국자 \"이란 핵시설·화학무기 개발시설도 공격대상\"<NYT>",
-   "link": "https://www.yna.co.kr/view/AKR20270102021700071",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:07:08 +0900",
+   "published": "Sat, 2 Jan 2027 11:02:43 +0900",
    "summary": "(",
-   "id": "ea10fa383aed",
-   "score": 4
-  },
-  {
-   "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20270102018451071",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:06:56 +0900",
-   "summary": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령은 1일(현지시간) 대이란 군사공격 재개를 공식 확인했다.",
-   "id": "eb33fad229cb",
-   "score": 4
-  },
-  {
-   "title": "[속보] 이란 군사령부 \"美·이스라엘 공격에 압도적·결정적 대응 개시\"",
-   "link": "https://www.yna.co.kr/view/AKR20270102021600099",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:06:16 +0900",
-   "summary": "(",
-   "id": "347cb6a1d149",
-   "score": 4
-  },
-  {
-   "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
-   "link": "https://www.yna.co.kr/view/AKR20261231122600054",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:03:01 +0900",
-   "summary": "(전남광주=연합뉴스) 박철홍 기자 = 호남권 반도체 첨단 국가산업단지 내부에 대규모 주거·교육·상업·업무 기능을 갖춘 배후도시를 조성하는 구상이...",
-   "id": "4b7df57696a8",
-   "score": 4
-  },
-  {
-   "title": "경남교육청, 초중고 잇는 'AI·디지털 문해력 교육과정' 개발",
-   "link": "https://www.yna.co.kr/view/AKR20261231128700052",
-   "source": "연합뉴스",
-   "category": "news",
-   "grade": 4,
-   "published": "Sat, 2 Jan 2027 09:03:00 +0900",
-   "summary": "(창원=연합뉴스) 김동민 기자 = 경남도교육청은 초중고를 잇는 '경남형 인공지능(AI)·디지털 문해력(리터러시) 교육과정'을 개발했다고 2일 밝...",
-   "id": "019d1fe605e1",
+   "id": "0492801e9cbb",
    "score": 4
   }
  ],
@@ -605,10 +607,5 @@
    "id": "8201074b2716"
   }
  ],
- "errors": [
-  "Google뉴스:KEC 전기설비규정: HTTP Error 503: Service Unavailable",
-  "Google뉴스:소상공인 지원: HTTP Error 503: Service Unavailable",
-  "Google뉴스:개인사업자 세금: HTTP Error 503: Service Unavailable",
-  "Google뉴스:가열식 가습기: HTTP Error 503: Service Unavailable"
- ]
+ "errors": []
 }
