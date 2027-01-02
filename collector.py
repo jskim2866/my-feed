@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import hashlib, html, json, re, sys, urllib.parse, urllib.request
+import hashlib, html, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -10,9 +10,16 @@ KST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; my-feed-collector/1.0)"}
 
 def fetch(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read()
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt == 0:
+                time.sleep(10)
+                continue
+            raise
 
 def parse_feed(data, source, category, grade):
     items = []
@@ -42,10 +49,20 @@ def main():
         feeds.append({"name": "Google뉴스:" + t["keyword"], "category": t["category"], "grade": 2,
                       "url": "https://news.google.com/rss/search?q=" + q + "&hl=ko&gl=KR&ceid=KR:ko"})
     for f in feeds:
+        time.sleep(2)
         try:
             items += parse_feed(fetch(f["url"]), f["name"], f["category"], f["grade"])
         except Exception as e:
             errors.append(f["name"] + ": " + str(e))
+    # 실패한 출처는 이전 수집 기사 유지
+    failed = {e.split(": HTTP")[0] for e in errors}
+    try:
+        prev = json.loads((ROOT / "data/latest.json").read_text(encoding="utf-8"))
+        for it in prev.get("items", []):
+            if it.get("source") in failed:
+                items.append(it)
+    except Exception:
+        pass
     seen, scored = set(), []
     for it in items:
         blob = it["title"] + " " + it["summary"]
@@ -79,12 +96,14 @@ def main():
         return 1
     random_pool = []
     for f in cfg["random_feeds"]:
+        time.sleep(2)
         try:
             random_pool += parse_feed(fetch(f["url"]), f["name"], f["category"], f["grade"])
         except Exception as e:
             errors.append(f["name"] + ": " + str(e))
     news_items, seen_n = [], set()
     for f in cfg.get("news_feeds", []):
+        time.sleep(2)
         try:
             for it in parse_feed(fetch(f["url"]), f["name"], f["category"], f["grade"]):
                 key = hashlib.sha1(norm_title(it["title"])[:40].encode()).hexdigest()
