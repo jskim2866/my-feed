@@ -14,6 +14,16 @@
    "category": "life",
    "keyword": "가열식 가습기",
    "added_at": "2027-01-02"
+  },
+  {
+   "category": "health",
+   "keyword": "불면증",
+   "added_at": "2027-01-02"
+  },
+  {
+   "category": "sec",
+   "keyword": "Microsoft Copilot",
+   "added_at": "2027-01-02"
   }
  ],
  "exclude": [
